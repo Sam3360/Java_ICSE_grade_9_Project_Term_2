@@ -10,4 +10,4 @@ This is all for BlueJ Compiler
 [![Browse Codes](https://img.shields.io/badge/Browse%20Codes-2ea44f?style=for-the-badge)](./codes/)
 
 
-If you'd like the question paper for practice, [![Browse Questions](https://img.shields.io/badge/Browse%20Questions-2ea44f?style=for-the-badge)](./codes/QUESTIONS.md)
+If you'd like the question paper for practice -> [![Browse Questions](https://img.shields.io/badge/Browse%20Questions-2ea44f?style=for-the-badge)](./codes/QUESTIONS.md)
